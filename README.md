@@ -396,6 +396,8 @@ no page refresh needed):
 - **Parchment** — dark serif text on a light cream card, in both the
   lower-third and Bible-only layouts.
 
+- **Christmas** — Gold's structure with a crimson badge (snowflake mark) and
+  accent on an evergreen card.
 All styles remain bottom-anchored, per the rest of the overlay, and respect
 `prefers-reduced-motion` (the pop animation is skipped either way).
 
@@ -446,8 +448,8 @@ PySide6 window:
   transcription, disables Bible detection, or affects `?bible=true`, which
   remains a hard per-browser override for a dedicated OBS scene.
 - **Bible style** — buttons to switch the output page's verse styling
-  between **Gold** (the default), **Classic**, **Royal**, **Modern** and
-  **Parchment**. Purely an appearance setting;
+  between **Gold** (the default), **Classic**, **Royal**, **Modern**,
+  **Parchment** and **Christmas**. Purely an appearance setting;
   never touches the current reference, transcription, or Bible detection.
   See [Web output](#web-output) for what each style looks like.
 - **Verse-pair navigator** — when the current reference spans more than two

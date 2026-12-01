@@ -378,6 +378,7 @@ button {
 [data-style="royal"] .style-swatch { background: #b79cff; }
 [data-style="modern"] .style-swatch { background: #37d6c4; }
 [data-style="parchment"] .style-swatch { background: #efe0bf; }
+[data-style="christmas"] .style-swatch { background: linear-gradient(90deg, #d4313d 50%, #2f8f4e 50%); }
 
 /* ---- Session reference list ------------------------------------------- */
 

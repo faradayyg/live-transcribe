@@ -74,7 +74,7 @@ log = logging.getLogger(__name__)
 
 _STATIC_DIR = Path(__file__).parent / "static"
 _VALID_DISPLAY_MODES = ("subtitles_bible", "bible_only")
-BIBLE_STYLES = ("gold", "classic", "royal", "modern", "parchment")
+BIBLE_STYLES = ("gold", "classic", "royal", "modern", "parchment", "christmas")
 
 
 class WebOutputServer:

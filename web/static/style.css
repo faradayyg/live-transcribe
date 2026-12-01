@@ -467,6 +467,22 @@ body:not(.bible-only)[data-bible-style="parchment"] #view-bible {
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.55);
 }
 
+/* "christmas": crimson badge and accent on an evergreen card, with a
+   snowflake in place of Gold's star. */
+body[data-bible-style="christmas"] {
+  --gold: #d4313d;
+  --gold-bright: #e8505b;
+  --gold-dim: #a8202b;
+  --parchment: #fff8ec;
+  --bible-card-bg-1: #144a2b;
+  --bible-card-bg-2: #0a2616;
+  --badge-text: #ffffff;
+  --bible-glow: 212, 49, 61;
+}
+body[data-bible-style="christmas"] #bible-ref::before {
+  content: "\2744"; /* ❄ */
+}
+
 /* ------------------------------------------------------------------ */
 /* Connection dot                                                      */
 /* ------------------------------------------------------------------ */
